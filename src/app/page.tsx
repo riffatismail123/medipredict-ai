@@ -1,9 +1,21 @@
 "use client";
 
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Features from "@/components/Features";
+import DemoSection from "@/components/DemoSection";
+import ContactForm from "@/components/ContactForm";
+import Footer from "@/components/Footer";
+
 export default function Page() {
   return (
-    <div style={{ color: "white", padding: 40 }}>
-      <h1>Page is rendering</h1>
-    </div>
+    <>
+      <Header />
+      <Hero />
+      <Features />
+      <DemoSection />
+      <ContactForm />
+      <Footer />
+    </>
   );
 }

@@ -1,4 +1,4 @@
-@import "tailwindcss/preflight";
+@import "tailwindcss";
 @tailwind utilities;
 
 /* Root colors */
@@ -82,4 +82,4 @@ body {
 /* Smooth scroll */
 html {
   scroll-behavior: smooth;
-}
+} 
